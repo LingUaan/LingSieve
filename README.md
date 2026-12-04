@@ -33,9 +33,9 @@ The GPU HW will scale the program accordingly, there is no need to configure any
 <br/>Measurements V2.1 ... V2.3 taken with a NVIDIA GeForce GTX 1080 (Palit Gamerock)
 <br/> Measurements V3.x taken with a NVIDIA GeForce GTX 5060 Ti (Palit Infinity 3)
 
-Range | Count | V2.1 | V2.2 | V2.3 | V3.0 | V3.1 | V3.2 |
------ | ----- | ----------- | -------- | -------- | -------- | -------- | ------ |
-0 … 10^11	| 4.118.054.813	| 0,60s | 0,577s | 0,564s      | 0,225s   | 0,195s | 0,160s
+Range | Count | V2.1 | V2.2 | V2.3 | V3.0 | V3.1 | V3.2 | V3.3 |
+----- | ----- | ----------- | -------- | -------- | -------- | -------- | ------ | ------ |
+0 … 10^11	| 4.118.054.813	| 0,60s | 0,577s | 0,564s      | 0,225s   | 0,195s | 0,160s | 0,160s
 0 … 10^12	| 37.607.912.018	| 8,31s | 7,32s | 5,91s      | 2,993s    | 2,643s | 2,368s
 0 … 10^13	| 346.065.536.839	| 103s | 87,2s |75,9s    | 36,2s        | 33,1s  | 30,3s
 0 … 10^14	| 3.204.941.750.802	|  1231s| 1019s | 952s   | 439s       | 408s   | 368s
